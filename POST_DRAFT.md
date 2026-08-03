@@ -22,9 +22,8 @@ interpretability more broadly:
 4. Test whether motif M is enriched in the top-K relative to a background set.
 5. Report the enrichment. Motif M drives your phenomenon.
 
-I ran a version of this on a fine-tuned genomics foundation model and got a
-clean, biologically sensible answer with a good AUC. Then I ran it without step
-3, and the effect inverted.
+I have run a version of this pipeline myself, and I no longer trust the result I
+got from it.
 
 The problem is that steps 2 and 4 are measuring the same thing. A trained
 sequence model contains motif detectors — this is the least controversial claim
